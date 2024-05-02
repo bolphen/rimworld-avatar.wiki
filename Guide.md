@@ -16,9 +16,9 @@ A basic XML def entry would look like
 </Avatar.AvatarSomethingDef>
 ```
 where you should replace `Something` with the type of thing that you want to patch. Here is a complete list:
-- stylings: `FaceTattoo`, `BodyTattoo`, `Beard`, `Hair`, `Hediff` (i.e., bionics);
+- stylings: `FaceTattoo`, `BodyTattoo`, `Beard`, `Hair`, `HeadHediff` and `BodyHediff` (e.g., bionics, tentacles);
 - apparels: `Backgear`, `Bodygear`, `Facegear`, `Headgear`;
-- xenogene: `Head`, `Body`, `Ears`, `Nose`, `Mouth`, `Brows`, `Facial`, `Headbone`, `Eyes`.
+- xenogene: `Head`, `Body`, `Ears`, `Nose`, `Mouth`, `Brows`, `Facial`, `Headbone`, `Eyes`, `Back` (rendered behind body).
 
 **Optional.** For all defs, you can specify different textures used for children and newborns, as well as gender-specific ones.
 ```xml
